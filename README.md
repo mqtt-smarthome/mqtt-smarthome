@@ -57,7 +57,7 @@ still maintained and in use.
 A comprehensive list of software related to MQTT in general can be found on 
 [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt).
 
-The **spec** column names the [SPEC.md](SPEC.md) version a project announces; `—` means it follows
+The **spec** column names the [SPEC.md](SPEC.md) version a project follows; `—` means it follows
 the 2015 convention ([legacy/Architecture.md](legacy/Architecture.md)). A ✓ in the **she** column marks
 the interfaces built on [mqtt-interfaces-core](https://github.com/hobbyquaker/mqtt-interfaces-core),
 which [she](https://github.com/hobbyquaker/she) can install, configure and manage. Where two projects
@@ -72,32 +72,45 @@ If your software follows the convention, you are welcome to add this badge to it
 
 ### Interfaces
 
-| Project                                                               | Connects                                                                      | Spec | she |
-| --------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---- | --- |
-| [alexa-remote-mqtt](https://github.com/hobbyquaker/alexa-remote-mqtt) | Amazon Echo devices                                                           | 2.0  | ✓   |
-| [cul2mqtt](https://github.com/hobbyquaker/cul2mqtt)                   | Busware CUL: FS20, EM, HMS, S300TH, FHT, MAX!, …                              | 2.0  | ✓   |
-| [go-daikin2mqtt](https://github.com/SukramJ/go-daikin2mqtt)           | Daikin air conditioners and heat pumps through the ONECTA cloud               | 2.0  |     |
-| [ecoflow2mqtt](https://github.com/hobbyquaker/ecoflow2mqtt)           | EcoFlow STREAM and PowerStream micro-inverters                                | 2.0  | ✓   |
-| [fritz2mqtt](https://github.com/hobbyquaker/fritz2mqtt)               | AVM FRITZ!Box routers: DSL/WAN, traffic, WLAN, LAN hosts, call monitor        | 2.0  | ✓   |
-| [govee2mqtt](https://github.com/hobbyquaker/govee2mqtt)               | Govee WiFi lights (LAN API)                                                   | 2.0  | ✓   |
-| [helios2mqtt](https://github.com/mreschka/helios2mqtt)                | Helios EasyControls ventilation units (Modbus TCP)                            | —    |     |
-| [hm2mqtt.js](https://github.com/hobbyquaker/hm2mqtt.js)               | Homematic and Homematic IP through a CCU                                      | 2.0  | ✓   |
-| [openccu-loom](https://github.com/SukramJ/openccu-loom)               | Homematic and Homematic IP through CCUs and openccu-lite; REST, Matter bridge | 2.0  |     |
-| [homeconnect2mqtt](https://github.com/hobbyquaker/homeconnect2mqtt)   | BSH Home Connect appliances (Bosch, Siemens, Neff, Gaggenau, …)               | 2.0  | ✓   |
-| [go-homeconnect2mqtt](https://github.com/SukramJ/go-homeconnect2mqtt) | BSH Home Connect appliances, locally without the cloud                        | 2.0  |     |
-| [go-keba2mqtt](https://github.com/SukramJ/go-keba2mqtt)               | KEBA KeContact P40 wallboxes (Modbus TCP)                                     | 2.0  |     |
-| [lgsb2mqtt](https://github.com/hobbyquaker/lgsb2mqtt)                 | LG soundbars                                                                  | 2.0  | ✓   |
-| [lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)                 | LG webOS smart TVs                                                            | 2.0  | ✓   |
-| [mqttpc](https://github.com/hobbyquaker/mqttpc)                       | processes on a host                                                           | 2.0  | ✓   |
-| [go-mtec2mqtt](https://github.com/SukramJ/go-mtec2mqtt)               | M-TEC Energybutler hybrid PV/battery inverters (Modbus TCP)                   | 2.0  |     |
-| [sonos2mqtt](https://github.com/svrooij/sonos2mqtt)                   | Sonos speakers                                                                | —    |     |
-| [speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)       | internet speed tests                                                          | 2.0  | ✓   |
-| [unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)               | Ubiquiti UniFi network controllers: client presence, devices, WLANs           | 2.0  | ✓   |
-| [go-unifi2mqtt](https://github.com/SukramJ/go-unifi2mqtt)             | Ubiquiti UniFi Network through its official Integration API                   | 2.0  |     |
-| [untis2mqtt](https://github.com/hobbyquaker/untis2mqtt)               | WebUntis school timetables: lessons, changes, homework, absences              | 2.0  | ✓   |
-| [vag2mqtt](https://github.com/boesec/vag2mqtt)                        | Volkswagen Group vehicles (Audi first) through the manufacturer cloud         | 2.0  |     |
-| [wiim2mqtt](https://github.com/hobbyquaker/wiim2mqtt)                 | WiiM (LinkPlay) audio streamers                                               | 2.0  | ✓   |
-| [go-zendure2mqtt](https://github.com/SukramJ/go-zendure2mqtt)         | Zendure devices (SolarFlow), locally or through the cloud                     | 2.0  |     |
+| Project                                                                 | Connects                                                                      | Spec | she |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---- | --- |
+| [alexa-remote-mqtt](https://github.com/hobbyquaker/alexa-remote-mqtt)   | Amazon Echo devices                                                           | 2.0  | ✓   |
+| [chromecast2mqtt](https://github.com/handijk/chromecast2mqtt)           | Google Cast devices: Chromecast, Google Home and Nest speakers, Android TV    | 2.0  | ✓   |
+| [cul2mqtt](https://github.com/hobbyquaker/cul2mqtt)                     | Busware CUL: FS20, EM, HMS, S300TH, FHT, MAX!, …                              | 2.0  | ✓   |
+| [go-daikin2mqtt](https://github.com/SukramJ/go-daikin2mqtt)             | Daikin air conditioners and heat pumps through the ONECTA cloud               | 2.0  |     |
+| [denon2mqtt](https://github.com/handijk/denon2mqtt)                     | Denon and Marantz AV receivers (telnet protocol)                              | 2.0  | ✓   |
+| [denon-to-mqtt-gw](https://github.com/philipparndt/denon-to-mqtt-gw)    | Denon AV receivers: volume and power                                          | —    |     |
+| [ecoflow2mqtt](https://github.com/hobbyquaker/ecoflow2mqtt)             | EcoFlow STREAM and PowerStream micro-inverters                                | 2.0  | ✓   |
+| [eltako-to-mqtt-gw](https://github.com/mqtt-home/eltako-to-mqtt-gw)     | Eltako Series 62-IP actuators, with a web interface                           | —    |     |
+| [fhz2mqtt](https://github.com/sker65/fhz2mqtt)                          | ELV FHZ1000 PC / FHZ1300 PC: FHT heating devices                              | 2.0  | ✓   |
+| [fritz2mqtt](https://github.com/hobbyquaker/fritz2mqtt)                 | AVM FRITZ!Box routers: DSL/WAN, traffic, WLAN, LAN hosts, call monitor        | 2.0  | ✓   |
+| [fritzbox-to-mqtt-gw](https://github.com/mqtt-home/fritzbox-to-mqtt-gw) | AVM FRITZ!Box routers (TR-064)                                                | —    |     |
+| [govee2mqtt](https://github.com/hobbyquaker/govee2mqtt)                 | Govee WiFi lights (LAN API)                                                   | 2.0  | ✓   |
+| [helios2mqtt](https://github.com/mreschka/helios2mqtt)                  | Helios EasyControls ventilation units (Modbus TCP)                            | —    |     |
+| [hm2mqtt.js](https://github.com/hobbyquaker/hm2mqtt.js)                 | Homematic and Homematic IP through a CCU                                      | 2.0  | ✓   |
+| [openccu-loom](https://github.com/SukramJ/openccu-loom)                 | Homematic and Homematic IP through CCUs and openccu-lite; REST, Matter bridge | 2.0  |     |
+| [homeconnect2mqtt](https://github.com/hobbyquaker/homeconnect2mqtt)     | BSH Home Connect appliances (Bosch, Siemens, Neff, Gaggenau, …)               | 2.0  | ✓   |
+| [go-homeconnect2mqtt](https://github.com/SukramJ/go-homeconnect2mqtt)   | BSH Home Connect appliances, locally without the cloud                        | 2.0  |     |
+| [hue-to-mqtt-gw](https://github.com/mqtt-home/hue-to-mqtt-gw)           | Philips Hue, including Friends of Hue switches                                | —    |     |
+| [go-keba2mqtt](https://github.com/SukramJ/go-keba2mqtt)                 | KEBA KeContact P40 wallboxes (Modbus TCP)                                     | 2.0  |     |
+| [lgsb2mqtt](https://github.com/hobbyquaker/lgsb2mqtt)                   | LG soundbars                                                                  | 2.0  | ✓   |
+| [lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)                   | LG webOS smart TVs                                                            | 2.0  | ✓   |
+| [miele-to-mqtt-gw](https://github.com/mqtt-home/miele-to-mqtt-gw)       | Miele appliances through miele@home                                           | —    |     |
+| [mqttpc](https://github.com/hobbyquaker/mqttpc)                         | processes on a host                                                           | 2.0  | ✓   |
+| [go-mtec2mqtt](https://github.com/SukramJ/go-mtec2mqtt)                 | M-TEC Energybutler hybrid PV/battery inverters (Modbus TCP)                   | 2.0  |     |
+| [MyMQTTNodeIOT](https://github.com/mqttiotstuff/MyMQTTNodeIOT)          | scripts for NodeMCU / ESP8266 sensors and actuators                           | —    |     |
+| [mqtt4rclone](https://github.com/Legobas/mqtt4rclone)                   | Rclone: control and monitor file synchronisation                              | —    |     |
+| [sonos2mqtt](https://github.com/svrooij/sonos2mqtt)                     | Sonos speakers                                                                | —    |     |
+| [speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)         | internet speed tests                                                          | 2.0  | ✓   |
+| [tado2mqtt](https://github.com/handijk/tado2mqtt)                       | tado° cloud: heating zones, hot water, home presence                          | 2.0  | ✓   |
+| [unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)                 | Ubiquiti UniFi network controllers: client presence, devices, WLANs           | 2.0  | ✓   |
+| [go-unifi2mqtt](https://github.com/SukramJ/go-unifi2mqtt)               | Ubiquiti UniFi Network through its official Integration API                   | 2.0  |     |
+| [unifi-access-mqtt](https://github.com/mqtt-home/unifi-access-mqtt)     | UniFi Access: external doorbell buttons for the readers                       | —    |     |
+| [untis2mqtt](https://github.com/hobbyquaker/untis2mqtt)                 | WebUntis school timetables: lessons, changes, homework, absences              | 2.0  | ✓   |
+| [vag2mqtt](https://github.com/boesec/vag2mqtt)                          | Volkswagen Group vehicles (Audi first) through the manufacturer cloud         | 2.0  |     |
+| [wiim2mqtt](https://github.com/hobbyquaker/wiim2mqtt)                   | WiiM (LinkPlay) audio streamers                                               | 2.0  | ✓   |
+| [workspace2mqtt](https://github.com/handijk/workspace2mqtt)             | Google Workspace or Gmail: new mail (IMAP IDLE) and calendar changes          | 2.0  | ✓   |
+| [go-zendure2mqtt](https://github.com/SukramJ/go-zendure2mqtt)           | Zendure devices (SolarFlow), locally or through the cloud                     | 2.0  |     |
 
 Libraries for writing interfaces:
 [mqtt-interfaces-core](https://github.com/hobbyquaker/mqtt-interfaces-core) (Node.js) — every
@@ -118,6 +131,8 @@ Assistant discovery layer of SukramJ's go-\*2mqtt bridges.
 | Project                                                         | What it is                                                                                             |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | [Smart Home Engine ("she")](https://github.com/hobbyquaker/she) | scripts in plain JavaScript, MQTT and Matter, a web IDE; manages mqtt-interfaces-core based interfaces |
+| [mqtt-timer](https://github.com/Legobas/mqtt-timer)             | a programmable timer and scheduler that publishes MQTT messages                                        |
+| [shelly-commands](https://github.com/mqtt-home/shelly-commands) | high-level commands (tilting blinds) for Shelly 2PM covers                                             |
 
 ### User interface
 
