@@ -81,6 +81,7 @@ If your software follows the convention, you are welcome to add this badge to it
 | [denon2mqtt](https://github.com/handijk/denon2mqtt)                     | Denon and Marantz AV receivers (telnet protocol)                              | 2.0  | ✓   |
 | [denon-to-mqtt-gw](https://github.com/philipparndt/denon-to-mqtt-gw)    | Denon AV receivers: volume and power                                          | —    |     |
 | [ecoflow2mqtt](https://github.com/hobbyquaker/ecoflow2mqtt)             | EcoFlow STREAM and PowerStream micro-inverters                                | 2.0  | ✓   |
+| [go-eebus2mqtt](https://github.com/SukramJ/go-eebus2mqtt)               | eeBUS: power limits of the grid operator (German §14a EnWG) for evcc          | 2.0  |     |
 | [eltako-to-mqtt-gw](https://github.com/mqtt-home/eltako-to-mqtt-gw)     | Eltako Series 62-IP actuators, with a web interface                           | —    |     |
 | [fhz2mqtt](https://github.com/sker65/fhz2mqtt)                          | ELV FHZ1000 PC / FHZ1300 PC: FHT heating devices                              | 2.0  | ✓   |
 | [fritz2mqtt](https://github.com/hobbyquaker/fritz2mqtt)                 | AVM FRITZ!Box routers: DSL/WAN, traffic, WLAN, LAN hosts, call monitor        | 2.0  | ✓   |
@@ -99,6 +100,7 @@ If your software follows the convention, you are welcome to add this badge to it
 | [mqttpc](https://github.com/hobbyquaker/mqttpc)                         | processes on a host                                                           | 2.0  | ✓   |
 | [go-mtec2mqtt](https://github.com/SukramJ/go-mtec2mqtt)                 | M-TEC Energybutler hybrid PV/battery inverters (Modbus TCP)                   | 2.0  |     |
 | [MyMQTTNodeIOT](https://github.com/mqttiotstuff/MyMQTTNodeIOT)          | scripts for NodeMCU / ESP8266 sensors and actuators                           | —    |     |
+| [nanoleaf2mqtt](https://github.com/boesec/nanoleaf2mqtt)                | Nanoleaf light panels, locally                                                | 2.0  |     |
 | [mqtt4rclone](https://github.com/Legobas/mqtt4rclone)                   | Rclone: control and monitor file synchronisation                              | —    |     |
 | [sonos2mqtt](https://github.com/svrooij/sonos2mqtt)                     | Sonos speakers                                                                | —    |     |
 | [speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)         | internet speed tests                                                          | 2.0  | ✓   |
@@ -136,9 +138,19 @@ Assistant discovery layer of SukramJ's go-\*2mqtt bridges.
 
 ### User interface
 
-| Project                                    | What it is                                     |
-| ------------------------------------------ | ---------------------------------------------- |
-| [feezal](https://github.com/feezal/feezal) | visually build MQTT-driven apps and dashboards |
+| Project                                                                 | What it is                                     |
+| ----------------------------------------------------------------------- | ---------------------------------------------- |
+| [feezal](https://github.com/feezal/feezal)                              | visually build MQTT-driven apps and dashboards |
+| [mqtt-smarthome-webui](https://github.com/dersimn/mqtt-smarthome-webui) | a web interface described in one YAML file     |
+
+### Matter
+
+Bridges that bring devices from the broker into Matter ecosystems (Apple Home, Google Home, Alexa, …).
+
+| Project                                                   | What it is                                                                                 |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [mqtt2matter](https://github.com/hobbyquaker/mqtt2matter) | maps any MQTT topics onto Matter devices; comes with presets for mqtt-smarthome interfaces |
+| [matter-rs](https://github.com/boesec/matter-rs)          | a Matter bridge in Rust, itself an mqtt-smarthome 2.0 instance (pre-release)               |
 
 ### Works well alongside
 
